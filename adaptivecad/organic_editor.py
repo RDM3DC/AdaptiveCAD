@@ -11,6 +11,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 from adaptivecad.organic_character import CharacterRecipe, build_character, pose_character
+from adaptivecad.organic_equipment import EquipmentRecipe, equip_character, validate_equipment
 from adaptivecad.organic_face import FaceParameters
 from adaptivecad.organic_material import MaterialRecipe, generate_material
 from adaptivecad.organic_skinning import axis_angle
@@ -27,9 +28,12 @@ class EditorState:
     surface: str = "camouflage"
     wear: float = .25
     angles: dict[str, float] = field(default_factory=dict)
+    equipment: EquipmentRecipe | None = None
 
 
 def validate(state):
+    if state.equipment is not None:
+        validate_equipment(state.equipment)
     r = state.recipe
     if (not isinstance(r, CharacterRecipe) or not isinstance(r.face, FaceParameters)
             or not np.isfinite(r.height) or not 1.2 <= r.height <= 2.3
@@ -49,7 +53,11 @@ def validate(state):
 
 def encode_state(state):
     validate(state)
-    return json.dumps({"version":1, **asdict(state)}, sort_keys=True, indent=2,
+    payload=asdict(state)
+    version=2 if state.equipment is not None else 1
+    if version==1:
+        payload.pop("equipment")
+    return json.dumps({"version":version, **payload}, sort_keys=True, indent=2,
                       allow_nan=False)+"\n"
 
 
@@ -59,13 +67,25 @@ def decode_state(data):
         raise ValueError("recipe exceeds size limit")
     try:
         d=json.loads(data)
-        if set(d)!={"version","recipe","lod","surface","wear","angles"} or d["version"]!=1:
+        base={"version","recipe","lod","surface","wear","angles"}
+        if not isinstance(d,dict) or type(d.get("version")) is not int:
+            raise ValueError("unknown recipe schema")
+        equipment=None
+        if d["version"]==2 and set(d)==base|{"equipment"}:
+            e=dict(d["equipment"])
+            if set(e)!=set(asdict(EquipmentRecipe())):
+                raise ValueError("unknown equipment schema")
+            for k in e:
+                if k.endswith("_offset"):
+                    e[k]=tuple(e[k])
+            equipment=EquipmentRecipe(**e)
+        elif d["version"]!=1 or set(d)!=base:
             raise ValueError("unknown recipe schema")
         r=dict(d["recipe"])
         if set(r)!={"height","build","face","seed"} or set(r["face"])!=set(asdict(FaceParameters())):
             raise ValueError("unknown character schema")
         r["face"]=FaceParameters(**r["face"])
-        state=EditorState(CharacterRecipe(**r),d["lod"],d["surface"],d["wear"],d["angles"])
+        state=EditorState(CharacterRecipe(**r),d["lod"],d["surface"],d["wear"],d["angles"],equipment)
         validate(state)
         return state
     except (TypeError, KeyError, AttributeError, OverflowError) as exc:
@@ -83,16 +103,18 @@ class Editor:
 
     def evaluate(self,state):
         validate(state)
-        key=(state.recipe,state.lod)
+        key=(state.recipe,state.lod,state.equipment)
         if key!=self._key:
             self._character=build_character(state.recipe,lod=state.lod)
+            if state.equipment is not None:
+                self._character=equip_character(self._character,state.recipe,state.equipment,lod=state.lod)
             self._key=key
         mkey=(state.recipe.seed,state.wear,state.surface)
         if mkey!=self._material_key:
             self._maps={name:generate_material(MaterialRecipe(kind=kind,seed=state.recipe.seed,
                                                               size=128,wear=state.wear))
                         for name,kind in (("skin","skin"),("camouflage",state.surface),
-                                          ("boot","fabric"))}
+                                          ("boot","fabric"),("gear","painted_metal"))}
             self._material_key=mkey
         rotations={k:axis_angle([0,1,0] if k=="head" else [1,0,0],np.deg2rad(v))
                    for k,v in state.angles.items()}
@@ -114,7 +136,8 @@ def preview(character,positions,maps,*,yaw=0.,pitch=0.,size=(480,640),head_only=
     rx=np.array([[1,0,0],[0,cx,-sx],[0,sx,cx]])
     rot=rx@ry
     selected=[name for name in character.parts if not head_only or
-              name in ("head","eye_r","eye_l","ear_r","ear_l")]
+              name in ("head","eye_r","eye_l","ear_r","ear_l","gear_helmet","gear_helmet_rim",
+                       "gear_earcup_r","gear_earcup_l")]
     triangles=[]
     colors=[]
     for name in selected:
