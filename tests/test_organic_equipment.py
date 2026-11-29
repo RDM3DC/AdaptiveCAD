@@ -7,7 +7,13 @@ from pathlib import Path
 import numpy as np
 
 from adaptivecad.organic_character import CharacterRecipe, build_character, pose_character
-from adaptivecad.organic_editor import Editor, EditorState, decode_state, encode_state, export_character
+from adaptivecad.organic_editor import (
+    Editor,
+    EditorState,
+    decode_state,
+    encode_state,
+    export_character,
+)
 from adaptivecad.organic_equipment import EquipmentRecipe, equip_character, socket_positions
 from adaptivecad.organic_mesh import Mesh, mesh_report
 from adaptivecad.organic_skinning import axis_angle
