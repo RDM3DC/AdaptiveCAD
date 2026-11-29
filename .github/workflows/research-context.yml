@@ -1,0 +1,33 @@
+name: Local research context adapter
+on:
+  pull_request:
+    paths:
+      - 'tools/research_context.py'
+      - 'tests/test_research_context.py'
+      - 'docs/RESEARCH_CONTEXT.md'
+      - '.github/workflows/research-context.yml'
+permissions:
+  contents: read
+jobs:
+  portable:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+          submodules: false
+          lfs: false
+      - name: Synthetic local context fixture
+        run: |
+          git rev-parse HEAD
+          python --version
+          node --version
+          python tests/test_research_context.py
