@@ -42,7 +42,7 @@ def main():
                             previous[side]=v
                     else:
                         previous.pop(side,None)
-                    frame["feet"][side]={"ankle":s.targets[side].tolist(),"stance":s.stance[side],
+                    frame["feet"][side]={"ankle":s.targets[side].tolist(),"stance":bool(s.stance[side]),
                                          "sole_y":floor}
                 samples.append(frame)
             key=kind+"-"+label
