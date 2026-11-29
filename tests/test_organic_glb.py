@@ -62,7 +62,8 @@ class OrganicGlbTests(unittest.TestCase):
         _,_,maps=Editor().evaluate(EditorState(equipment=EquipmentRecipe()))
         cls.path=Path(cls.temp.name)/"character.glb"
         cls.report=export_animated_glb(cls.path,cls.character,maps,fps=20)
-        cls.doc,cls.get,cls.binary=read_glb(cls.path)
+        cls.doc,get,cls.binary=read_glb(cls.path)
+        cls.get=staticmethod(get)
 
     def test_serialized_geometry_skin_and_materials(self):
         c,doc,get=self.character,self.doc,self.get
