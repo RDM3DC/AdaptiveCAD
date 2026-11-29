@@ -26,13 +26,15 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install numpy==2.2.6 ruff==0.11.13 pillow==11.3.0
-      - run: python -m ruff check adaptivecad/organic_mesh.py adaptivecad/organic_anatomy.py tests/test_organic_mesh.py tests/test_organic_anatomy.py examples/organic_loft_demo.py examples/organic_anatomy_demo.py adaptivecad/organic_face.py tests/test_organic_face.py examples/organic_face_demo.py adaptivecad/organic_skinning.py tests/test_organic_skinning.py examples/organic_skinning_demo.py adaptivecad/organic_material.py tests/test_organic_material.py examples/organic_material_demo.py
+      - run: python -m ruff check adaptivecad/organic_mesh.py adaptivecad/organic_anatomy.py tests/test_organic_mesh.py tests/test_organic_anatomy.py examples/organic_loft_demo.py examples/organic_anatomy_demo.py adaptivecad/organic_face.py tests/test_organic_face.py examples/organic_face_demo.py adaptivecad/organic_skinning.py tests/test_organic_skinning.py examples/organic_skinning_demo.py adaptivecad/organic_material.py tests/test_organic_material.py examples/organic_material_demo.py adaptivecad/organic_sampling.py tests/test_organic_sampling.py examples/organic_sampling_demo.py adaptivecad/organic_character.py tests/test_organic_character.py examples/organic_character_demo.py
       - run: python -m unittest discover -s tests -p "test_organic*.py" -v
       - run: python -m examples.organic_loft_demo organic-demo
       - run: python -m examples.organic_anatomy_demo anatomy-demo
       - run: python -m examples.organic_face_demo face-demo
       - run: python -m examples.organic_skinning_demo skinning-demo
       - run: python -m examples.organic_material_demo material-demo
+      - run: python -m examples.organic_sampling_demo sampling-demo
+      - run: python -m examples.organic_character_demo character-demo
       - uses: actions/upload-artifact@v4
         with:
           name: organic-demo-${{ matrix.os }}
@@ -42,4 +44,6 @@ jobs:
             face-demo/
             skinning-demo/
             material-demo/
+            sampling-demo/
+            character-demo/
           if-no-files-found: error
