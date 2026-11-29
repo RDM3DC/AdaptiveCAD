@@ -5,7 +5,6 @@ import numpy as np
 
 from adaptivecad.organic_mesh import Mesh, mesh_report, mirror, profile_loft
 
-
 SECTIONS = [
     [0.0, 0.02, 0.0, 0.12, 0.08, 2.0],
     [0.23, 0.0, 0.02, 0.17, 0.10, 2.5],
