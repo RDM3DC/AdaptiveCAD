@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install numpy==2.2.6 ruff==0.11.13 pillow==11.3.0
-      - run: python -m ruff check adaptivecad/organic_mesh.py adaptivecad/organic_anatomy.py tests/test_organic_mesh.py tests/test_organic_anatomy.py examples/organic_loft_demo.py examples/organic_anatomy_demo.py adaptivecad/organic_face.py tests/test_organic_face.py examples/organic_face_demo.py adaptivecad/organic_skinning.py tests/test_organic_skinning.py examples/organic_skinning_demo.py adaptivecad/organic_material.py tests/test_organic_material.py examples/organic_material_demo.py adaptivecad/organic_sampling.py tests/test_organic_sampling.py examples/organic_sampling_demo.py adaptivecad/organic_character.py tests/test_organic_character.py examples/organic_character_demo.py adaptivecad/organic_editor.py adaptivecad/organic_editor_ui.py tests/test_organic_editor.py examples/organic_editor_demo.py adaptivecad/organic_equipment.py tests/test_organic_equipment.py examples/organic_equipment_demo.py adaptivecad/organic_seams.py adaptivecad/organic_hands.py tests/test_organic_detail.py examples/organic_detail_demo.py
+      - run: python -m ruff check adaptivecad/organic_mesh.py adaptivecad/organic_anatomy.py tests/test_organic_mesh.py tests/test_organic_anatomy.py examples/organic_loft_demo.py examples/organic_anatomy_demo.py adaptivecad/organic_face.py tests/test_organic_face.py examples/organic_face_demo.py adaptivecad/organic_skinning.py tests/test_organic_skinning.py examples/organic_skinning_demo.py adaptivecad/organic_material.py tests/test_organic_material.py examples/organic_material_demo.py adaptivecad/organic_sampling.py tests/test_organic_sampling.py examples/organic_sampling_demo.py adaptivecad/organic_character.py tests/test_organic_character.py examples/organic_character_demo.py adaptivecad/organic_editor.py adaptivecad/organic_editor_ui.py tests/test_organic_editor.py examples/organic_editor_demo.py adaptivecad/organic_equipment.py tests/test_organic_equipment.py examples/organic_equipment_demo.py adaptivecad/organic_seams.py adaptivecad/organic_hands.py tests/test_organic_detail.py examples/organic_detail_demo.py adaptivecad/organic_motion.py adaptivecad/organic_glb.py tests/test_organic_glb.py examples/organic_glb_demo.py
       - run: python -m unittest discover -s tests -p "test_organic*.py" -v
       - run: python -m examples.organic_loft_demo organic-demo
       - run: python -m examples.organic_anatomy_demo anatomy-demo
@@ -38,6 +38,7 @@ jobs:
       - run: python -m examples.organic_editor_demo editor-demo
       - run: python -m examples.organic_equipment_demo equipment-demo
       - run: python -m examples.organic_detail_demo detail-demo
+      - run: python -m examples.organic_glb_demo animated-demo
       - uses: actions/upload-artifact@v4
         with:
           name: organic-demo-${{ matrix.os }}
@@ -52,4 +53,5 @@ jobs:
             editor-demo/
             equipment-demo/
             detail-demo/
+            animated-demo/
           if-no-files-found: error
