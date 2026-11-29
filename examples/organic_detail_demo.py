@@ -6,7 +6,12 @@ from pathlib import Path
 
 from PIL import Image
 
-from adaptivecad.organic_character import Character, CharacterRecipe, build_character, pose_character
+from adaptivecad.organic_character import (
+    Character,
+    CharacterRecipe,
+    build_character,
+    pose_character,
+)
 from adaptivecad.organic_editor import Editor, EditorState, preview
 from adaptivecad.organic_equipment import EquipmentRecipe, equip_character
 from adaptivecad.organic_hands import DIGITS, detail_hands, finger_curl
