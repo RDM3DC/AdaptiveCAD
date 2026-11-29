@@ -6,10 +6,10 @@ import argparse
 import hashlib
 import json
 import os
-from pathlib import Path
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 PIN = re.compile(r"[0-9a-f]{40}\Z")
 MODULES = (
@@ -222,7 +222,7 @@ def main():
         print(json.dumps(result, sort_keys=True))
     except (MemoryError, OSError, ValueError, KeyError, TypeError, AttributeError,
             subprocess.TimeoutExpired):
-        print("CADering memory refused or failed. Check pins, approved modules, "
+        print("Research context refused or failed. Check pins, approved modules, "
               "local storage, request and evidence; do not use a failed output.",
               file=sys.stderr)
         return 1
