@@ -15,6 +15,7 @@ from adaptivecad.organic_editor import (
     export_character,
     preview,
 )
+from adaptivecad.organic_equipment import GROUPS, EquipmentRecipe
 from adaptivecad.organic_face import FaceParameters
 
 
@@ -41,8 +42,8 @@ class CharacterWindow:
         ttk.Label(panel,text="CHARACTER AUTHORING").pack(anchor="w")
         tabs=ttk.Notebook(panel)
         tabs.pack(fill="both",expand=True)
-        shape,face,pose,material=[ttk.Frame(tabs,padding=8) for _ in range(4)]
-        for name,page in (("Body",shape),("Face",face),("Pose",pose),("Material",material)):
+        shape,face,pose,material,gear=[ttk.Frame(tabs,padding=8) for _ in range(5)]
+        for name,page in (("Body",shape),("Face",face),("Pose",pose),("Material",material),("Gear",gear)):
             tabs.add(page,text=name)
         self.slider(shape,"height","Height (m)",1.2,2.3,1.78)
         self.slider(shape,"build","Body build",.75,1.35,1.)
@@ -58,6 +59,29 @@ class CharacterWindow:
         ttk.Entry(material,textvariable=self.seed).pack(fill="x")
         self.seed.trace_add("write",self.schedule)
         self.slider(material,"wear","Wear",0,1,.25)
+        self.gear_enabled=tk.BooleanVar(value=False)
+        ttk.Checkbutton(gear,text="Enable equipment",variable=self.gear_enabled,
+                        command=self.schedule).pack(anchor="w")
+        self.gear_switches={}
+        self.gear_offsets={}
+        for group in GROUPS:
+            var=tk.BooleanVar(value=True)
+            self.gear_switches[group]=var
+            ttk.Checkbutton(gear,text=group.title(),variable=var,
+                            command=self.schedule).pack(anchor="w")
+        self.pouches=tk.StringVar(value="3")
+        ttk.Label(gear,text="Front pouches").pack(anchor="w")
+        count=ttk.Combobox(gear,textvariable=self.pouches,values=("0","1","2","3","4"),state="readonly")
+        count.pack(fill="x")
+        count.bind("<<ComboboxSelected>>",self.schedule)
+        sockets=ttk.Notebook(gear)
+        sockets.pack(fill="x",pady=6)
+        for group in GROUPS:
+            page=ttk.Frame(sockets,padding=4)
+            sockets.add(page,text=group.title())
+            self.gear_offsets[group]={}
+            for axis in ("x","y","z"):
+                self.slider(page,axis,axis.upper()+" offset (m)",-.08,.08,0.,self.gear_offsets[group])
         ttk.Label(panel,text="Geometry detail").pack(anchor="w")
         box=ttk.Combobox(panel,textvariable=self.lod,values=("far","mid","near"),state="readonly")
         box.pack(fill="x")
@@ -96,9 +120,15 @@ class CharacterWindow:
     def state(self):
         values={k:v.get() for k,v in self.variables.items()}
         face=FaceParameters(**{k:values[k] for k in FaceParameters.__dataclass_fields__})
+        equipment=None
+        if self.gear_enabled.get():
+            settings={k:v.get() for k,v in self.gear_switches.items()}
+            settings.update({k+"_offset":tuple(v[a].get() for a in ("x","y","z"))
+                             for k,v in self.gear_offsets.items()})
+            equipment=EquipmentRecipe(**settings,pouch_count=int(self.pouches.get()))
         return EditorState(CharacterRecipe(values["height"],values["build"],face,int(self.seed.get())),
                            self.lod.get(),self.surface.get(),values["wear"],
-                           {k:v.get() for k,v in self.angles.items() if v.get()!=0})
+                           {k:v.get() for k,v in self.angles.items() if v.get()!=0},equipment)
 
     def schedule(self,*_):
         if self.loading:
@@ -136,6 +166,13 @@ class CharacterWindow:
             self.surface.set(state.surface)
             for k,v in self.angles.items():
                 v.set(state.angles.get(k,0))
+            self.gear_enabled.set(state.equipment is not None)
+            gear=state.equipment or EquipmentRecipe()
+            self.pouches.set(str(gear.pouch_count))
+            for k,v in self.gear_switches.items():
+                v.set(getattr(gear,k))
+                for axis,value in zip(("x","y","z"),getattr(gear,k+"_offset")):
+                    self.gear_offsets[k][axis].set(value)
         finally:
             self.loading=False
         self.schedule()
