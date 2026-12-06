@@ -1,0 +1,6 @@
+# Tested Linux versions; candidate Windows resolution, not a full transitive lock.
+# Install only in a separate operator-approved environment.
+numpy==2.3.5
+cadquery==2.8.0
+cadquery-ocp==7.9.3.1.1
+vtk==9.6.2
