@@ -1,0 +1,6 @@
+---
+name: adaptivecad-mesh-repair
+description: Conservatively clean exact duplicate and zero-area binary STL triangles and correct winding before model duplication.
+---
+# Mesh repair v1.8.1
+Run `python -m unittest discover -s scripts -v` within this skill. Requires NumPy; tests also require trimesh. Run `python scripts/mesh_repair.py original.stl cleaned.stl --units mm` on trusted input, with external time and memory limits. Output must not exist. Retain stdout JSON receipt and original. Only exact coordinate duplicate and zero-area triangles are removed; normals regenerated and winding propagated across shared edges. Reject open edges, nonmanifold edges/vertex links, multiple shells, nonorientability and zero signed volume. No tolerance welding, hole filling, self-intersection checks or nesting inference. No vertex movement among retained triangles. Signed volume is a candidate, not a solid certificate. Binary STL only, 150000 triangles maximum. Explicit units retained, no conversion. Run independent geometry validation and duplication on cleaned candidate, never treat cleanup alone as acceptance. No MCP addition. Linux focused tests 8/8 passed; full regression and Windows pending. This adds a separate preprocessing skill without changing existing reconstruction gates.
