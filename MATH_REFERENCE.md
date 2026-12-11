@@ -266,3 +266,10 @@ Essential for πₐ dynamics and constraint systems:
 ### Cache invalidation criteria
 - Curvature field changes
 - Constraint modifications
+
+
+## AMG research extension (2026-12-11)
+
+M_g and S_g describe the logarithmic relative geometry of two positive-definite metrics. Pi_a^rel is distinct from the optical Jacobi and historical scalar branches. Z_AMG denotes a retained solver response basis; O_g, T_AMG, R_AMG and A_AMG designate observation, certified refinement, checkpoint rollback and memory admission/abstention. For CAD adoption, specify physical units, exact native geometry and feature history, compare matched tolerances and verify actual B-rep or mesh output independently. No CAD kernel, MCP, feature-history or runtime integration has been added.
+
+[Canonical AMG symbol extension](https://github.com/RDM3DC/canonical-core/blob/a48d648a5f6387ae9512f027520c84869c34535f/docs/amg-symbol-registry-v1.md) · [AMG01–06 research record and corrected negative results](https://github.com/RDM3DC/Groks-Matrix-PI_a/blob/29c20648f56035a9bb7132895998fc9c1534b029/README.md). AMG05: 10/10 restricted smooth-near-repeat checks; AMG06 corrected: 6/9, zero successful recoveries in 192 probes, all three efficiency/generalization targets failed. These are synthetic scalar solver results, not new geometry or physics.
