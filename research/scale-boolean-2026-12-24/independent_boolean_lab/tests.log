@@ -1,0 +1,18 @@
+test_analytic_membership (test_engine.Tests.test_analytic_membership) ... ok
+test_bad_params (test_engine.Tests.test_bad_params) ... ok
+test_body (test_engine.Tests.test_body) ... ok
+test_brep_roundtrip (test_engine.Tests.test_brep_roundtrip) ... ok
+test_clip (test_engine.Tests.test_clip) ... ok
+test_failed_transaction (test_engine.Tests.test_failed_transaction) ... ok
+test_initial (test_engine.Tests.test_initial) ... ok
+test_lru (test_engine.Tests.test_lru) ... ok
+test_rollback (test_engine.Tests.test_rollback) ... ok
+test_same (test_engine.Tests.test_same) ... ok
+test_single_cutter (test_engine.Tests.test_single_cutter) ... ok
+test_step_roundtrip (test_engine.Tests.test_step_roundtrip) ... ok
+test_topology_change (test_engine.Tests.test_topology_change) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.133s
+
+OK

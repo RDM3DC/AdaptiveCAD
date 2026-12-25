@@ -1,0 +1,13 @@
+test_benchmark_receipt (__main__.ScaleTests.test_benchmark_receipt) ... ok
+test_membership (__main__.ScaleTests.test_membership) ... ok
+test_normalized_boolean_solids (__main__.ScaleTests.test_normalized_boolean_solids) ... ok
+test_relative_tessellation (__main__.ScaleTests.test_relative_tessellation) ... ok
+test_saved_brep (__main__.ScaleTests.test_saved_brep) ... ok
+test_scale_rejection (__main__.ScaleTests.test_scale_rejection) ... ok
+test_volume_scaling (__main__.ScaleTests.test_volume_scaling) ... ok
+test_zero_rebuild (__main__.ScaleTests.test_zero_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.093s
+
+OK

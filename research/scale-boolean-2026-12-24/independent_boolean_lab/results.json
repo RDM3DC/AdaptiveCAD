@@ -1,0 +1,3287 @@
+{
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "cadquery": "2.8.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "capacity_per_node": 8,
+  "points_per_case": 320,
+  "examples": {
+    "example_00": {
+      "a": 1.0,
+      "b": 1.0,
+      "c0": 1.0,
+      "c1": 1.0,
+      "c2": 1.0,
+      "clip": 1.0
+    },
+    "example_10": {
+      "a": 1.0,
+      "b": 1.0,
+      "c0": 1.0,
+      "c1": 1.0,
+      "c2": 4.0,
+      "clip": 1.0
+    },
+    "example_11": {
+      "a": 1.0,
+      "b": 1.0,
+      "c0": 1.0,
+      "c1": 1.0,
+      "c2": 1.0,
+      "clip": 1.0
+    },
+    "example_14": {
+      "a": 1.0,
+      "b": 1.0,
+      "c0": 1.0,
+      "c1": 2.5,
+      "c2": 1.0,
+      "clip": 1.0
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "phase": "initial",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 43.70764,
+      "incremental_ms": 33.870972,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 0,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 11,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 1,
+      "phase": "clip",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 0.7
+      },
+      "full_ms": 38.979013,
+      "incremental_ms": 17.089501,
+      "primitive_builds": 1,
+      "booleans": 1,
+      "hits": 9,
+      "evictions": 0,
+      "rebuilt": [
+        "clip",
+        "final"
+      ],
+      "entries": 13,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 85.7466246584848,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 2,
+      "phase": "clip",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 0.85
+      },
+      "full_ms": 40.109399,
+      "incremental_ms": 16.114574,
+      "primitive_builds": 1,
+      "booleans": 1,
+      "hits": 9,
+      "evictions": 0,
+      "rebuilt": [
+        "clip",
+        "final"
+      ],
+      "entries": 15,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 131.86490137101728,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 3,
+      "phase": "clip",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.15
+      },
+      "full_ms": 35.693827,
+      "incremental_ms": 16.061902,
+      "primitive_builds": 1,
+      "booleans": 1,
+      "hits": 9,
+      "evictions": 0,
+      "rebuilt": [
+        "clip",
+        "final"
+      ],
+      "entries": 17,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 178.40545479608227,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 4,
+      "phase": "clip",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.3
+      },
+      "full_ms": 33.769052,
+      "incremental_ms": 15.337444,
+      "primitive_builds": 1,
+      "booleans": 1,
+      "hits": 9,
+      "evictions": 0,
+      "rebuilt": [
+        "clip",
+        "final"
+      ],
+      "entries": 19,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 201.6757315086147,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 5,
+      "phase": "clip",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 34.896259,
+      "incremental_ms": 2.700651,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 19,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 6,
+      "phase": "c2",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 0.5,
+        "clip": 1.0
+      },
+      "full_ms": 32.471011,
+      "incremental_ms": 26.026003,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 0,
+      "rebuilt": [
+        "c2",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 23,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 157.2734245833993,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 7,
+      "phase": "c2",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.5,
+        "clip": 1.0
+      },
+      "full_ms": 31.688254,
+      "incremental_ms": 26.249008,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 0,
+      "rebuilt": [
+        "c2",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 27,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 151.57143391713385,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 8,
+      "phase": "c2",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 38.015889,
+      "incremental_ms": 27.517437,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 0,
+      "rebuilt": [
+        "c2",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 31,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 9,
+      "phase": "c2",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 3.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.50554,
+      "incremental_ms": 25.324626,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 1,
+      "rebuilt": [
+        "c2",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 34,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 132.32721541848784,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 10,
+      "phase": "c2",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 4.0,
+        "clip": 1.0
+      },
+      "full_ms": 47.074047,
+      "incremental_ms": 37.749014,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 1,
+      "rebuilt": [
+        "c2",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 37,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 113.85054472370209,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        3,
+        20,
+        42,
+        28
+      ],
+      "reference_signature": [
+        3,
+        20,
+        42,
+        28
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 11,
+      "phase": "c2",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 40.906269,
+      "incremental_ms": 3.183845,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 37,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 12,
+      "phase": "c1",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 0.6,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 35.716157,
+      "incremental_ms": 28.182665,
+      "primitive_builds": 1,
+      "booleans": 4,
+      "hits": 6,
+      "evictions": 1,
+      "rebuilt": [
+        "c1",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 41,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 158.99556713628087,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 13,
+      "phase": "c1",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 31.625801,
+      "incremental_ms": 28.607531,
+      "primitive_builds": 1,
+      "booleans": 4,
+      "hits": 6,
+      "evictions": 1,
+      "rebuilt": [
+        "c1",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 45,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 14,
+      "phase": "c1",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 2.5,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 36.575569,
+      "incremental_ms": 32.608493,
+      "primitive_builds": 1,
+      "booleans": 4,
+      "hits": 6,
+      "evictions": 3,
+      "rebuilt": [
+        "c1",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 47,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 123.46792413536468,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        15,
+        38,
+        24
+      ],
+      "reference_signature": [
+        1,
+        15,
+        38,
+        24
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 15,
+      "phase": "c1",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 3.5,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 49.170323,
+      "incremental_ms": 41.944882,
+      "primitive_builds": 1,
+      "booleans": 4,
+      "hits": 6,
+      "evictions": 3,
+      "rebuilt": [
+        "c1",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 49,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 94.05184675747293,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        15,
+        39,
+        26
+      ],
+      "reference_signature": [
+        1,
+        15,
+        39,
+        26
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 16,
+      "phase": "c1",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 5.5,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 43.00614,
+      "incremental_ms": 31.664819,
+      "primitive_builds": 1,
+      "booleans": 4,
+      "hits": 6,
+      "evictions": 3,
+      "rebuilt": [
+        "c1",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 51,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 32.25628063546719,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        3,
+        17,
+        33,
+        22
+      ],
+      "reference_signature": [
+        3,
+        17,
+        33,
+        22
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 17,
+      "phase": "c1",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.708631,
+      "incremental_ms": 2.501106,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 51,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 18,
+      "phase": "c0",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 0.5,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 36.145154,
+      "incremental_ms": 27.594332,
+      "primitive_builds": 1,
+      "booleans": 4,
+      "hits": 6,
+      "evictions": 3,
+      "rebuilt": [
+        "c0",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 53,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 158.12165459986855,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 19,
+      "phase": "c0",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.6,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 34.536768,
+      "incremental_ms": 27.488383,
+      "primitive_builds": 1,
+      "booleans": 4,
+      "hits": 6,
+      "evictions": 3,
+      "rebuilt": [
+        "c0",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 55,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 148.92330692960667,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 20,
+      "phase": "c0",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 2.2,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.247252,
+      "incremental_ms": 27.019201,
+      "primitive_builds": 1,
+      "booleans": 4,
+      "hits": 6,
+      "evictions": 4,
+      "rebuilt": [
+        "c0",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 56,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 139.8444183199975,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 21,
+      "phase": "c0",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 3.1,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 43.625877,
+      "incremental_ms": 37.098961,
+      "primitive_builds": 1,
+      "booleans": 4,
+      "hits": 6,
+      "evictions": 4,
+      "rebuilt": [
+        "c0",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 57,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 120.87989860752944,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        2,
+        18,
+        42,
+        28
+      ],
+      "reference_signature": [
+        2,
+        18,
+        42,
+        28
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 22,
+      "phase": "c0",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 38.776898,
+      "incremental_ms": 2.716243,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 57,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 23,
+      "phase": "b",
+      "params": {
+        "a": 1.0,
+        "b": 0.55,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 37.565491,
+      "incremental_ms": 35.877478,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 2,
+      "rebuilt": [
+        "b",
+        "body",
+        "cut",
+        "final"
+      ],
+      "entries": 59,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 136.8393107946343,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        15,
+        45,
+        30
+      ],
+      "reference_signature": [
+        1,
+        15,
+        45,
+        30
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 24,
+      "phase": "b",
+      "params": {
+        "a": 1.0,
+        "b": 0.8,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 37.192128,
+      "incremental_ms": 35.974048,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 2,
+      "rebuilt": [
+        "b",
+        "body",
+        "cut",
+        "final"
+      ],
+      "entries": 61,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.4951780835498,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 25,
+      "phase": "b",
+      "params": {
+        "a": 1.0,
+        "b": 1.2,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 41.271222,
+      "incremental_ms": 37.255699,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 2,
+      "rebuilt": [
+        "b",
+        "body",
+        "cut",
+        "final"
+      ],
+      "entries": 63,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 165.69517808354976,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 26,
+      "phase": "b",
+      "params": {
+        "a": 1.0,
+        "b": 1.5,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 36.393732,
+      "incremental_ms": 34.285525,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 2,
+      "rebuilt": [
+        "b",
+        "body",
+        "cut",
+        "final"
+      ],
+      "entries": 65,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 185.1351780835498,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        9,
+        21,
+        14
+      ],
+      "reference_signature": [
+        1,
+        9,
+        21,
+        14
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 27,
+      "phase": "b",
+      "params": {
+        "a": 1.0,
+        "b": 2.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.621063,
+      "incremental_ms": 28.63433,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 2,
+      "rebuilt": [
+        "b",
+        "body",
+        "cut",
+        "final"
+      ],
+      "entries": 67,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 227.1351780835498,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 28,
+      "phase": "b",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.411745,
+      "incremental_ms": 2.501858,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 67,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 29,
+      "phase": "a",
+      "params": {
+        "a": 0.6,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 34.782689,
+      "incremental_ms": 31.642765,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 2,
+      "rebuilt": [
+        "a",
+        "body",
+        "cut",
+        "final"
+      ],
+      "entries": 69,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 75.58272318163601,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        17,
+        41,
+        26
+      ],
+      "reference_signature": [
+        1,
+        17,
+        41,
+        26
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 30,
+      "phase": "a",
+      "params": {
+        "a": 0.8,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 34.186986,
+      "incremental_ms": 31.342056,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 2,
+      "rebuilt": [
+        "a",
+        "body",
+        "cut",
+        "final"
+      ],
+      "entries": 71,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 112.8951780835498,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 31,
+      "phase": "a",
+      "params": {
+        "a": 1.2,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 31.654061,
+      "incremental_ms": 30.007614,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 3,
+      "rebuilt": [
+        "a",
+        "body",
+        "cut",
+        "final"
+      ],
+      "entries": 72,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 208.89517808354972,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 32,
+      "phase": "a",
+      "params": {
+        "a": 1.4,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 31.502944,
+      "incremental_ms": 27.486032,
+      "primitive_builds": 1,
+      "booleans": 3,
+      "hits": 7,
+      "evictions": 3,
+      "rebuilt": [
+        "a",
+        "body",
+        "cut",
+        "final"
+      ],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 246.33517808354975,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 33,
+      "phase": "a",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 31.576212,
+      "incremental_ms": 2.388799,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 34,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 29.457742,
+      "incremental_ms": 24.978517,
+      "primitive_builds": 0,
+      "booleans": 4,
+      "hits": 7,
+      "evictions": 4,
+      "rebuilt": [
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 35,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 31.878397,
+      "incremental_ms": 23.713802,
+      "primitive_builds": 0,
+      "booleans": 3,
+      "hits": 8,
+      "evictions": 3,
+      "rebuilt": [
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 36,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.045068,
+      "incremental_ms": 2.564417,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 37,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.954159,
+      "incremental_ms": 2.626843,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 38,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.379205,
+      "incremental_ms": 2.470122,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 39,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.691396,
+      "incremental_ms": 2.57426,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 40,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 36.492842,
+      "incremental_ms": 2.688998,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 41,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.443169,
+      "incremental_ms": 2.494418,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 42,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.982628,
+      "incremental_ms": 2.481345,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 43,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 36.100916,
+      "incremental_ms": 2.678252,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 44,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.36192,
+      "incremental_ms": 2.764038,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 45,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.528391,
+      "incremental_ms": 2.69446,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 46,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.30295,
+      "incremental_ms": 2.773049,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 47,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.157565,
+      "incremental_ms": 2.486521,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 48,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.013549,
+      "incremental_ms": 2.578707,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 49,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.233977,
+      "incremental_ms": 2.502863,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 50,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 31.809154,
+      "incremental_ms": 4.821727,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 51,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.898333,
+      "incremental_ms": 2.937582,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 52,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.101532,
+      "incremental_ms": 2.572325,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 53,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 34.664517,
+      "incremental_ms": 2.503527,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 54,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.695789,
+      "incremental_ms": 2.511691,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 55,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.4,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 33.578073,
+      "incremental_ms": 2.644871,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 149.3445945044531,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 56,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 1.0,
+        "clip": 1.0
+      },
+      "full_ms": 36.158788,
+      "incremental_ms": 2.631451,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 155.13517808354982,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 57,
+      "phase": "rollback",
+      "params": {
+        "a": 1.0,
+        "b": 1.0,
+        "c0": 1.0,
+        "c1": 1.0,
+        "c2": 2.0,
+        "clip": 1.0
+      },
+      "full_ms": 32.534782,
+      "incremental_ms": 2.563524,
+      "primitive_builds": 0,
+      "booleans": 0,
+      "hits": 11,
+      "evictions": 0,
+      "rebuilt": [],
+      "entries": 73,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 146.5821920841516,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 58,
+      "phase": "mixed",
+      "params": {
+        "a": 1.0459454024282602,
+        "b": 0.9662000675606882,
+        "c0": 1.213946894357142,
+        "c1": 1.0672444511770989,
+        "c2": 1.0997420383458854,
+        "clip": 1.2292849487200412
+      },
+      "full_ms": 36.669948,
+      "incremental_ms": 37.518672,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 5,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 79,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 198.6818369853655,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 59,
+      "phase": "mixed",
+      "params": {
+        "a": 0.8234232669968831,
+        "b": 1.043134000297506,
+        "c0": 1.1465036990636177,
+        "c1": 1.1652422142202634,
+        "c2": 0.9038605256792774,
+        "clip": 1.1510818321926153
+      },
+      "full_ms": 39.802483,
+      "incremental_ms": 39.576147,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 5,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 85,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 130.93020996020937,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        19,
+        57,
+        38
+      ],
+      "reference_signature": [
+        1,
+        19,
+        57,
+        38
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 60,
+      "phase": "mixed",
+      "params": {
+        "a": 0.8688712097359251,
+        "b": 1.1851401025603747,
+        "c0": 0.9603423223642693,
+        "c1": 0.8505099830579312,
+        "c2": 1.0867058602911017,
+        "clip": 1.177469602131423
+      },
+      "full_ms": 40.27635,
+      "incremental_ms": 41.256987,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 8,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 161.63965969140324,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        19,
+        57,
+        38
+      ],
+      "reference_signature": [
+        1,
+        19,
+        57,
+        38
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 61,
+      "phase": "mixed",
+      "params": {
+        "a": 0.8667262021832512,
+        "b": 0.9848167461255732,
+        "c0": 0.8101807329723797,
+        "c1": 0.8340134327056348,
+        "c2": 0.8109877044387382,
+        "clip": 1.0157941432151238
+      },
+      "full_ms": 33.342173,
+      "incremental_ms": 33.835928,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 11,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 131.10564651695893,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": true,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 62,
+      "phase": "mixed",
+      "params": {
+        "a": 1.0040992152244401,
+        "b": 1.1160304084395172,
+        "c0": 1.1698981094839844,
+        "c1": 1.117375103202369,
+        "c2": 0.9252457096750545,
+        "clip": 1.127384345157958
+      },
+      "full_ms": 38.978572,
+      "incremental_ms": 41.752167,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 11,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 179.7438343830683,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 63,
+      "phase": "mixed",
+      "params": {
+        "a": 1.159027314594347,
+        "b": 0.8780469537566882,
+        "c0": 1.1104517673469283,
+        "c1": 1.1171692084693967,
+        "c2": 1.0404231540647941,
+        "clip": 0.9675058892366387
+      },
+      "full_ms": 31.778166,
+      "incremental_ms": 31.117171,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 11,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 183.55316942792646,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 64,
+      "phase": "mixed",
+      "params": {
+        "a": 1.144262715156367,
+        "b": 1.104128206947536,
+        "c0": 0.9469290197338395,
+        "c1": 0.9357479110834839,
+        "c2": 0.891579885666733,
+        "clip": 0.8169064401682551
+      },
+      "full_ms": 30.82013,
+      "incremental_ms": 31.049715,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 11,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 141.0439964427786,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 65,
+      "phase": "mixed",
+      "params": {
+        "a": 0.8486828047999355,
+        "b": 1.0253663956721233,
+        "c0": 1.1912796416253666,
+        "c1": 1.2073746469619364,
+        "c2": 1.1531587594058639,
+        "clip": 0.8636633822588563
+      },
+      "full_ms": 38.92104,
+      "incremental_ms": 46.544909,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 11,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 102.05318841977802,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 66,
+      "phase": "mixed",
+      "params": {
+        "a": 1.0756788902349272,
+        "b": 0.9796154469934706,
+        "c0": 0.8711177718331683,
+        "c1": 0.930118757446599,
+        "c2": 0.8285412046874724,
+        "clip": 1.2335059734704261
+      },
+      "full_ms": 37.075519,
+      "incremental_ms": 36.193425,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 11,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 216.96887286359592,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 67,
+      "phase": "mixed",
+      "params": {
+        "a": 0.8489000871994953,
+        "b": 1.1325438876757432,
+        "c0": 0.8895205425104847,
+        "c1": 1.2413788697052148,
+        "c2": 0.986892746787164,
+        "clip": 1.0661817540100729
+      },
+      "full_ms": 41.72364,
+      "incremental_ms": 38.979925,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 11,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 135.98729322022103,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 68,
+      "phase": "mixed",
+      "params": {
+        "a": 1.1011813782606006,
+        "b": 0.9492509884035506,
+        "c0": 0.8646751213652548,
+        "c1": 1.0169955632002814,
+        "c2": 1.182201146314105,
+        "clip": 1.165179105994271
+      },
+      "full_ms": 36.254671,
+      "incremental_ms": 35.332897,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 11,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 207.90260082905434,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    },
+    {
+      "index": 69,
+      "phase": "mixed",
+      "params": {
+        "a": 0.8517079950356,
+        "b": 1.0927852602300936,
+        "c0": 0.9965726076274208,
+        "c1": 1.1046166010701812,
+        "c2": 1.177118924147554,
+        "clip": 0.8910660688335431
+      },
+      "full_ms": 39.329877,
+      "incremental_ms": 38.930357,
+      "primitive_builds": 6,
+      "booleans": 5,
+      "hits": 0,
+      "evictions": 11,
+      "rebuilt": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "clip",
+        "body",
+        "cutters01",
+        "cutters",
+        "cut",
+        "final"
+      ],
+      "entries": 88,
+      "full_booleans": 5,
+      "full_primitives": 6,
+      "volume": 111.94666860901711,
+      "relative_volume_error": 0.0,
+      "bounds_error_mm": 0.0,
+      "signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "reference_signature": [
+        1,
+        13,
+        33,
+        22
+      ],
+      "topology_changed": false,
+      "point_mismatch": 0,
+      "reference_mismatch": 0,
+      "scale_mismatches": 0,
+      "passed": true
+    }
+  ],
+  "failed_transaction_preserved": true
+}
