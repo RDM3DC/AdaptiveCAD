@@ -1,0 +1,118 @@
+{
+  "scale_boolean_lab/README.md": {
+    "git_blob": "da1559ff55db0cb0b4f89f9ee1ce26634546f58f",
+    "bytes": 4441
+  },
+  "scale_boolean_lab/benchmark.py": {
+    "git_blob": "c3a098d4f141326f28845c52220db5e3dc1596e1",
+    "bytes": 5724
+  },
+  "scale_boolean_lab/instances.json": {
+    "git_blob": "9e8a70400dc907cc92a4e26f51c1613f460ccbfa",
+    "bytes": 823
+  },
+  "scale_boolean_lab/normalized_part.brep": {
+    "git_blob": "360c357c3cc648ea2dab44e84535bb4d0d07a964",
+    "bytes": 8236
+  },
+  "scale_boolean_lab/normalized_part.step": {
+    "git_blob": "6b750f5f2c573f8e545b36929a7c91306fa918d1",
+    "bytes": 42131
+  },
+  "scale_boolean_lab/recipe.json": {
+    "git_blob": "ea2412a775230998e5ef1f973d35c936f03df874",
+    "bytes": 342
+  },
+  "scale_boolean_lab/results.json": {
+    "git_blob": "ffa793ea6225b4de5cd9d6687ada66e41f387d15",
+    "bytes": 45059
+  },
+  "scale_boolean_lab/run.log": {
+    "git_blob": "076db96d75ddbeb75ef46fff38a3f208ccd354eb",
+    "bytes": 854
+  },
+  "scale_boolean_lab/summarize.py": {
+    "git_blob": "679f13f6f9aca26e878282db998c335f1fbadadc",
+    "bytes": 1657
+  },
+  "scale_boolean_lab/summary.csv": {
+    "git_blob": "78cd1cdea9ccd66e2ffbb69e15ac6cd213f8c577",
+    "bytes": 1502
+  },
+  "scale_boolean_lab/test_benchmark.py": {
+    "git_blob": "861ea85017b4f3afc4665e1422778fbd6b00cc96",
+    "bytes": 2343
+  },
+  "scale_boolean_lab/tests.log": {
+    "git_blob": "24a316dd63aa5615fb64fca301d194a9d6324c69",
+    "bytes": 674
+  },
+  "independent_boolean_lab/README.md": {
+    "git_blob": "9f2909cb012f33ba10822881554be53c1ad2e8dc",
+    "bytes": 4526
+  },
+  "independent_boolean_lab/benchmark.py": {
+    "git_blob": "1041c4f3fa2f159bf46033df358ce8639e74fff8",
+    "bytes": 4505
+  },
+  "independent_boolean_lab/engine.py": {
+    "git_blob": "58d9cdcd369107355b9efecafe9a15f054deb7ff",
+    "bytes": 3808
+  },
+  "independent_boolean_lab/example_00.brep": {
+    "git_blob": "360c357c3cc648ea2dab44e84535bb4d0d07a964",
+    "bytes": 8236
+  },
+  "independent_boolean_lab/example_00.step": {
+    "git_blob": "8e9856f22a39e8764cb8a72004a016f1d3411767",
+    "bytes": 42131
+  },
+  "independent_boolean_lab/example_10.brep": {
+    "git_blob": "74b3213b66b96c7b620f491323888f7ef8491b38",
+    "bytes": 12296
+  },
+  "independent_boolean_lab/example_10.step": {
+    "git_blob": "79ac91ae4ee1c0abd89d82403501c462b5f55338",
+    "bytes": 60502
+  },
+  "independent_boolean_lab/example_11.brep": {
+    "git_blob": "360c357c3cc648ea2dab44e84535bb4d0d07a964",
+    "bytes": 8236
+  },
+  "independent_boolean_lab/example_11.step": {
+    "git_blob": "a0dddb9c001ba58436261f1c0311cf35d2cca11a",
+    "bytes": 42131
+  },
+  "independent_boolean_lab/example_14.brep": {
+    "git_blob": "020be802d49c8a8157a72040685ee71b7ae94e14",
+    "bytes": 9423
+  },
+  "independent_boolean_lab/example_14.step": {
+    "git_blob": "039d692bd0bf79b6c6acaf973f76ce9691611a03",
+    "bytes": 48488
+  },
+  "independent_boolean_lab/recipe_examples.json": {
+    "git_blob": "71dc047042ca1f028be2198dc0aa803659150f60",
+    "bytes": 450
+  },
+  "independent_boolean_lab/results.json": {
+    "git_blob": "be56d0ff0a1cebb1a0ee79d460dd1c5c8d0729ca",
+    "bytes": 65606
+  },
+  "independent_boolean_lab/run.log": {
+    "git_blob": "0a03d63b01e0faefb206e0778c7c9c3ed1db62e9",
+    "bytes": 2203
+  },
+  "independent_boolean_lab/summary.csv": {
+    "git_blob": "295e0d35dc49695471d180e68adb4fb6b1bd478c",
+    "bytes": 6218
+  },
+  "independent_boolean_lab/test_engine.py": {
+    "git_blob": "d11568c13f6368b857e0e4735553b916f9f93b43",
+    "bytes": 3165
+  },
+  "independent_boolean_lab/tests.log": {
+    "git_blob": "50407535f5f0595c48ee4e43e7bc63bb3fccd7da",
+    "bytes": 872
+  }
+}
